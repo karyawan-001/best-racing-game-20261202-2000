@@ -1,6 +1,6 @@
-![make.fun](https://make.fun/badge/best-racing-game-20261202-2000.svg)
-![rank](https://make.fun/badge/best-racing-game-20261202-2000/karyawan-001/best-racing-game-20261202-2000/rank.svg)
-![reward](https://make.fun/badge/best-racing-game-20261202-2000/karyawan-001/best-racing-game-20261202-2000/reward.svg)
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/karyawan-001/best-racing-game-20261202-2000/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/karyawan-001/best-racing-game-20261202-2000/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
 
 # Ember GP — 3 tracks, 6 cars, 3 modes, 18 races of arcade racing
 
